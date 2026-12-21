@@ -1,0 +1,9 @@
+{
+  "name": "skill-lint",
+  "version": "0.1.0",
+  "description": "Zero-Dependency Agent Skill (SKILL.md) & Multi-Agent Plugin Validator + stdio MCP Server",
+  "license": "MIT",
+  "skills": [
+    "./skills/skill-lint"
+  ]
+}

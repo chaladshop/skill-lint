@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "skill-lint": {
+      "command": "python3",
+      "args": [
+        "skill_lint.py",
+        "mcp"
+      ],
+      "env": {}
+    }
+  }
+}
