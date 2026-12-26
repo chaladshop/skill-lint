@@ -4,6 +4,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-store.chaladshop.www%2Fai--tools-0f172a)](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop)
 
+[![skill-lint 28s HD demo](https://www.chaladshop.store/demos/media/demo-skill-lint.gif)](https://www.chaladshop.store/demos/media/demo-skill-lint.mp4)
+
+> **[Watch the 28-second 1280×720 HD demo (MP4) ↗](https://www.chaladshop.store/demos/media/demo-skill-lint.mp4)** · **[Storefront](https://www.chaladshop.store)** · **[Live Hosted MCP](https://www.chaladshop.store/mcp)**
+
 **Zero-Dependency Agent Skill (SKILL.md) & Multi-Agent Plugin Validator + stdio MCP Server**
 
 Lint SKILL.md YAML frontmatter, trigger descriptions, runnable examples, prompt-injection safety, and Claude/Cursor/Grok/Gemini/MCP plugin JSON manifests before publishing to skills.sh or ClawHub.
